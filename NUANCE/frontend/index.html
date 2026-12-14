@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUANCE | Content Intelligence</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a class="logo" href="#">NUANCE<span>.</span></a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#search">Search Articles</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <p class="tag">✦ AI-POWERED CONTENT INTELLIGENCE</p>
+    <h1>Read Beyond<br><span>The Words.</span></h1>
+    <p>
+        Discover emotional language, explore trigger phrases
+        and understand the deeper meaning behind online articles.
+    </p>
+    <a href="#search" class="hero-button">Explore NUANCE →</a>
+</section>
+
+<section class="search-section" id="search">
+    <p class="tag">YOUR INTELLIGENCE WORKSPACE</p>
+    <h2>Discover Any Article</h2>
+    <p>Search news, blogs and informational articles.</p>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search any topic..."
+        >
+
+        <select id="category">
+            <option value="all">All Articles</option>
+            <option value="news">News Articles</option>
+        </select>
+
+        <button id="searchButton">Search →</button>
+    </div>
+
+    <p id="searchStatus" role="status"></p>
+
+    <div id="articleResults"></div>
+</section>
+
+<section class="analysis-section" id="analysis" hidden>
+    <p class="tag">NUANCE ANALYSIS REPORT</p>
+    <h2>Article Intelligence</h2>
+
+    <div class="stats">
+        <div class="stat">
+            <h3 id="wordCount">0</h3>
+            <p>Words</p>
+        </div>
+        <div class="stat">
+            <h3 id="sentenceCount">0</h3>
+            <p>Sentences</p>
+        </div>
+        <div class="stat">
+            <h3 id="readingTime">0</h3>
+            <p>Reading Time (min)</p>
+        </div>
+    </div>
+
+    <div class="report">
+        <h3>Emotional Words</h3>
+        <p id="emotionalResult"></p>
+    </div>
+
+    <div class="report">
+        <h3>Trigger Phrases</h3>
+        <p id="triggerResult"></p>
+    </div>
+
+    <div class="report">
+        <h3>Claims Requiring Verification</h3>
+        <p id="claimsResult"></p>
+    </div>
+
+    <div class="report">
+        <h3>Positive Language</h3>
+        <p id="positiveResult"></p>
+    </div>
+
+    <div class="report">
+        <h3>Negative Language</h3>
+        <p id="negativeResult"></p>
+    </div>
+
+    <p id="disclaimer"></p>
+</section>
+
+<section class="about" id="about">
+    <p class="tag">ABOUT NUANCE</p>
+    <h2>Understanding More Than Words.</h2>
+    <p>
+        NUANCE helps users explore online content by identifying
+        emotional expressions, trigger phrases and claims that
+        may need further checking.
+    </p>
+    <p>Built with Python, Flask, HTML, CSS and JavaScript.</p>
+</section>
+
+<footer>
+    <h2>NUANCE<span>.</span></h2>
+    <p>Look deeper. Think smarter. Understand better.</p>
+    <p>© 2026 NUANCE</p>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+Flask
+trafilatura
+ddgs
+requests
